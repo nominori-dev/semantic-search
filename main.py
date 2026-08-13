@@ -1,4 +1,5 @@
 from semantic_search.tokenizer import tokenize
+from semantic_search.vocabulary import build_vocabulary, build_vocabulary_from_docs
 
 
 def main():
@@ -11,6 +12,16 @@ if __name__ == "__main__":
 """
 
     tokens = tokenize(text)
-    print(tokens)
+    vocabulary = build_vocabulary(tokens)
+    print(vocabulary)
+
+    documents = [
+        ["this", "is", "the", "first", "document"],
+        ["this", "document", "is", "the", "second", "document"],
+        ["and", "this", "is", "the", "third", "one"],
+        ["is", "this", "the", "first", "document"],
+    ]
+
+    print(build_vocabulary_from_docs(documents))
 
     #main()
