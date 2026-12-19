@@ -16,6 +16,12 @@ dependencies = [
     "textual>=1.0.0",
 ]
 
+[project.optional-dependencies]
+benchmark = [
+    "kaleido>=1.0.0",
+    "plotly>=6.0.0",
+]
+
 [project.scripts]
 semantic-search = "semantic_search.cli_run:main"
 semantic-train = "semantic_search.cli_train:main"

@@ -1,0 +1,320 @@
+{
+  "benchmark_version": "v1",
+  "timestamp_utc": "2026-12-19T20:54:43.384107+00:00",
+  "environment": {
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "system": "Darwin",
+    "machine": "arm64",
+    "python_version": "3.14.9",
+    "cpu_count": 10,
+    "worker_sweep": [
+      1,
+      2,
+      4,
+      8,
+      10
+    ],
+    "pymupdf_version": "2.3",
+    "numpy_version": "2.5.5"
+  },
+  "pdf_batch": [
+    {
+      "workload": "pdf_batch_20x5",
+      "parser_mode": "fast_parser",
+      "fast_parser": true,
+      "workers": 1,
+      "pdfs": 20,
+      "total_pages": 100,
+      "elapsed_sec": 1.0967,
+      "pages_per_sec": 91.18,
+      "speedup_vs_1w": 1.0
+    },
+    {
+      "workload": "pdf_batch_20x5",
+      "parser_mode": "fast_parser",
+      "fast_parser": true,
+      "workers": 2,
+      "pdfs": 20,
+      "total_pages": 100,
+      "elapsed_sec": 0.7798,
+      "pages_per_sec": 128.24,
+      "speedup_vs_1w": 1.41
+    },
+    {
+      "workload": "pdf_batch_20x5",
+      "parser_mode": "fast_parser",
+      "fast_parser": true,
+      "workers": 4,
+      "pdfs": 20,
+      "total_pages": 100,
+      "elapsed_sec": 0.5445,
+      "pages_per_sec": 183.64,
+      "speedup_vs_1w": 2.01
+    },
+    {
+      "workload": "pdf_batch_20x5",
+      "parser_mode": "fast_parser",
+      "fast_parser": true,
+      "workers": 8,
+      "pdfs": 20,
+      "total_pages": 100,
+      "elapsed_sec": 0.566,
+      "pages_per_sec": 176.69,
+      "speedup_vs_1w": 1.94
+    },
+    {
+      "workload": "pdf_batch_20x5",
+      "parser_mode": "fast_parser",
+      "fast_parser": true,
+      "workers": 10,
+      "pdfs": 20,
+      "total_pages": 100,
+      "elapsed_sec": 0.6384,
+      "pages_per_sec": 156.63,
+      "speedup_vs_1w": 1.72
+    },
+    {
+      "workload": "pdf_batch_20x5",
+      "parser_mode": "pymupdf_layout_onnx",
+      "fast_parser": false,
+      "workers": 1,
+      "pdfs": 20,
+      "total_pages": 100,
+      "elapsed_sec": 4.085,
+      "pages_per_sec": 24.48,
+      "speedup_vs_1w": 1.0
+    },
+    {
+      "workload": "pdf_batch_20x5",
+      "parser_mode": "pymupdf_layout_onnx",
+      "fast_parser": false,
+      "workers": 2,
+      "pdfs": 20,
+      "total_pages": 100,
+      "elapsed_sec": 3.1393,
+      "pages_per_sec": 31.85,
+      "speedup_vs_1w": 1.3
+    },
+    {
+      "workload": "pdf_batch_20x5",
+      "parser_mode": "pymupdf_layout_onnx",
+      "fast_parser": false,
+      "workers": 4,
+      "pdfs": 20,
+      "total_pages": 100,
+      "elapsed_sec": 4.6036,
+      "pages_per_sec": 21.72,
+      "speedup_vs_1w": 0.89
+    },
+    {
+      "workload": "pdf_batch_20x5",
+      "parser_mode": "pymupdf_layout_onnx",
+      "fast_parser": false,
+      "workers": 8,
+      "pdfs": 20,
+      "total_pages": 100,
+      "elapsed_sec": 6.0171,
+      "pages_per_sec": 16.62,
+      "speedup_vs_1w": 0.68
+    },
+    {
+      "workload": "pdf_batch_20x5",
+      "parser_mode": "pymupdf_layout_onnx",
+      "fast_parser": false,
+      "workers": 10,
+      "pdfs": 20,
+      "total_pages": 100,
+      "elapsed_sec": 6.3687,
+      "pages_per_sec": 15.7,
+      "speedup_vs_1w": 0.64
+    }
+  ],
+  "pdf_monolith": [
+    {
+      "workload": "pdf_monolith_240p",
+      "parser_mode": "fast_parser",
+      "fast_parser": true,
+      "workers": 1,
+      "total_pages": 240,
+      "elapsed_sec": 2.7023,
+      "pages_per_sec": 88.81,
+      "speedup_vs_1w": 1.0
+    },
+    {
+      "workload": "pdf_monolith_240p",
+      "parser_mode": "fast_parser",
+      "fast_parser": true,
+      "workers": 2,
+      "total_pages": 240,
+      "elapsed_sec": 1.7639,
+      "pages_per_sec": 136.06,
+      "speedup_vs_1w": 1.53
+    },
+    {
+      "workload": "pdf_monolith_240p",
+      "parser_mode": "fast_parser",
+      "fast_parser": true,
+      "workers": 4,
+      "total_pages": 240,
+      "elapsed_sec": 1.1594,
+      "pages_per_sec": 207.01,
+      "speedup_vs_1w": 2.33
+    },
+    {
+      "workload": "pdf_monolith_240p",
+      "parser_mode": "fast_parser",
+      "fast_parser": true,
+      "workers": 8,
+      "total_pages": 240,
+      "elapsed_sec": 1.1791,
+      "pages_per_sec": 203.54,
+      "speedup_vs_1w": 2.29
+    },
+    {
+      "workload": "pdf_monolith_240p",
+      "parser_mode": "fast_parser",
+      "fast_parser": true,
+      "workers": 10,
+      "total_pages": 240,
+      "elapsed_sec": 1.2243,
+      "pages_per_sec": 196.04,
+      "speedup_vs_1w": 2.21
+    },
+    {
+      "workload": "pdf_monolith_240p",
+      "parser_mode": "pymupdf_layout_onnx",
+      "fast_parser": false,
+      "workers": 1,
+      "total_pages": 240,
+      "elapsed_sec": 9.2678,
+      "pages_per_sec": 25.9,
+      "speedup_vs_1w": 1.0
+    }
+  ],
+  "chunking": [
+    {
+      "workload": "markdown_chunking_210_files",
+      "workers": 1,
+      "files": 216,
+      "chunks": 1812,
+      "elapsed_sec": 0.1545,
+      "files_per_sec": 1397.75,
+      "chunks_per_sec": 11725.54,
+      "speedup_vs_1w": 1.0
+    },
+    {
+      "workload": "markdown_chunking_210_files",
+      "workers": 2,
+      "files": 216,
+      "chunks": 1812,
+      "elapsed_sec": 0.2591,
+      "files_per_sec": 833.59,
+      "chunks_per_sec": 6992.87,
+      "speedup_vs_1w": 0.6
+    },
+    {
+      "workload": "markdown_chunking_210_files",
+      "workers": 4,
+      "files": 216,
+      "chunks": 1812,
+      "elapsed_sec": 0.2599,
+      "files_per_sec": 830.99,
+      "chunks_per_sec": 6971.06,
+      "speedup_vs_1w": 0.59
+    },
+    {
+      "workload": "markdown_chunking_210_files",
+      "workers": 8,
+      "files": 216,
+      "chunks": 1812,
+      "elapsed_sec": 0.3519,
+      "files_per_sec": 613.73,
+      "chunks_per_sec": 5148.48,
+      "speedup_vs_1w": 0.44
+    },
+    {
+      "workload": "markdown_chunking_210_files",
+      "workers": 10,
+      "files": 216,
+      "chunks": 1812,
+      "elapsed_sec": 0.4302,
+      "files_per_sec": 502.04,
+      "chunks_per_sec": 4211.53,
+      "speedup_vs_1w": 0.36
+    }
+  ],
+  "search": {
+    "bm25f": [
+      {
+        "engine": "bm25f_inverted",
+        "scale": "1x",
+        "scale_factor": 1,
+        "documents": 35,
+        "chunks": 302,
+        "vocab_size": 4217,
+        "index_size_kb": 1033.3,
+        "build_ms": 38.6,
+        "save_ms": 5.5,
+        "load_ms": 7.87,
+        "query_mean_ms": 0.542,
+        "query_p50_ms": 0.561,
+        "query_p95_ms": 1.027,
+        "qps": 1843.7
+      },
+      {
+        "engine": "bm25f_inverted",
+        "scale": "5x",
+        "scale_factor": 5,
+        "documents": 175,
+        "chunks": 1510,
+        "vocab_size": 4358,
+        "index_size_kb": 4676.6,
+        "build_ms": 188.6,
+        "save_ms": 23.23,
+        "load_ms": 33.37,
+        "query_mean_ms": 2.779,
+        "query_p50_ms": 2.622,
+        "query_p95_ms": 5.319,
+        "qps": 359.9
+      },
+      {
+        "engine": "bm25f_inverted",
+        "scale": "15x",
+        "scale_factor": 15,
+        "documents": 525,
+        "chunks": 4530,
+        "vocab_size": 4717,
+        "index_size_kb": 13794.5,
+        "build_ms": 565.56,
+        "save_ms": 63.69,
+        "load_ms": 99.72,
+        "query_mean_ms": 8.233,
+        "query_p50_ms": 7.834,
+        "query_p95_ms": 15.746,
+        "qps": 121.5
+      }
+    ],
+    "legacy_bow": [
+      {
+        "engine": "legacy_bow_cosine",
+        "scale": "1x",
+        "scale_factor": 1,
+        "documents": 36,
+        "query_mean_ms": 14.41,
+        "query_p50_ms": 14.42,
+        "query_p95_ms": 14.99,
+        "qps": 69.39
+      },
+      {
+        "engine": "legacy_bow_cosine",
+        "scale": "5x",
+        "scale_factor": 5,
+        "documents": 180,
+        "query_mean_ms": 69.42,
+        "query_p50_ms": 69.3,
+        "query_p95_ms": 70.89,
+        "qps": 14.4
+      }
+    ]
+  }
+}
