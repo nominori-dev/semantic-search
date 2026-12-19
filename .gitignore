@@ -1,0 +1,25 @@
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# OS & editor files
+.DS_Store
+.env
+.env.*
+
+# Pipeline input/output & trained artifacts (keep directory .gitkeep files)
+in/*
+!in/.gitkeep
+out_pdf/*
+!out_pdf/.gitkeep
+out_md/*
+!out_md/.gitkeep
+index/*
+!index/.gitkeep
