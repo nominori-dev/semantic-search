@@ -1,13 +1,13 @@
-from semantic_search.search import search
+from __future__ import annotations
 
+import sys
+from pathlib import Path
 
-def main():
-    query = input("Search: ")
+_SRC = Path(__file__).resolve().parent / "src"
+if str(_SRC) not in sys.path:
+    sys.path.insert(0, str(_SRC))
 
-    results = search(query, "corpus")
-
-    for filename, score in results:
-        print(f"{filename}: {score:.4f}")
+from semantic_search.cli_run import main
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

@@ -1,19 +1,24 @@
 [project]
 name = "semantic-search"
 version = "0.1.0"
-description = "Add your description here"
+description = "PDF-to-Markdown translator with structure-aware BM25 section search"
 readme = "README.md"
 authors = [
     { name = "nominori-dev", email = "antonshimchico37@gmail.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "matplotlib>=3.11.1",
-    "numpy>=2.5.2",
+    "httpx>=0.28.0",
+    "numpy>=2.2.0",
+    "pymupdf>=1.25.0",
+    "pymupdf4llm>=0.0.17",
+    "rich>=13.9.0",
+    "textual>=1.0.0",
 ]
 
 [project.scripts]
-semantic-search = "semantic_search:main"
+semantic-search = "semantic_search.cli_run:main"
+semantic-train = "semantic_search.cli_train:main"
 
 [build-system]
 requires = ["uv_build>=0.12.3,<0.13.0"]
@@ -23,3 +28,7 @@ build-backend = "uv_build"
 dev = [
     "pytest>=9.1.1",
 ]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
