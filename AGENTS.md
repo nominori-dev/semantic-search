@@ -34,7 +34,7 @@ This file defines the architecture, conventions, strict model policies, and exec
 ├── out_pdf/                  # Processed PDFs (versioned: name.pdf, name_v2.pdf, ...)
 ├── out_md/                   # Translated monolith Markdown files referencing out_pdf/
 ├── index/                    # Persisted trained BM25F index (bm25_index.json)
-├── corpus/                   # Built-in sample technical Markdown corpus
+├── corpus/                   # Your own Markdown documents (git-ignored)
 ├── src/semantic_search/
 │   ├── model_policy.py       # Strict Qwen3-4B allowlist & OpenAI-compatible client
 │   ├── pdf_translator.py     # Deterministic parser, page heuristics, versioning, LLM fallback

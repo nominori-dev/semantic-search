@@ -32,6 +32,13 @@ Two-stage local **PDF-to-Markdown** translation and **structure-aware BM25F** se
 .venv/bin/python run.py -q "matrix multiplication blocking" --top-k 5
 ```
 
+## Your own documents
+
+The repository ships without a text corpus. Put Markdown files in `corpus/` (ignored by git) or PDFs in `in/`, then run
+`train.py`. The published benchmarks used sections of [Algorithms for Modern Hardware](https://en.algorithmica.org/hpc/)
+by Sergey Slotin. The book is copyrighted, so its text is not included here; the search and chunking benchmarks need
+your own files in `corpus/`.
+
 ## Benchmarks
 
 - **[Benchmarks v1](benchmarks/v1/README.md)** — Single-worker vs multi-worker scaling for PDF translation & Markdown chunking, and BM25F vs legacy BoW+Cosine search latency with interactive Plotly visuals.

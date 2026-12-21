@@ -2,6 +2,8 @@
 
 from pathlib import Path
 
+import pytest
+
 from semantic_search.bm25 import (
     SearchHit,
     StructureBM25Index,
@@ -224,8 +226,8 @@ def test_bm25f_save_load_roundtrip_and_empty_index(tmp_path: Path):
 
 def test_bm25f_against_real_corpus():
     corpus_dir = Path(__file__).resolve().parent.parent / "corpus"
-    if not corpus_dir.exists():
-        return
+    if not (corpus_dir / "algorithms" / "matmul.md").exists():
+        pytest.skip("local corpus/ is not present")
 
     chunks = load_markdown_chunks([corpus_dir], base_dir=corpus_dir.parent)
     index = StructureBM25Index.build(chunks)

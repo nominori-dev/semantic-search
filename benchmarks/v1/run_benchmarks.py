@@ -214,6 +214,8 @@ def benchmark_chunking(worker_counts: list[int]) -> list[dict[str, Any]]:
     """Measure Markdown chunking across 210 files (~6x built-in corpus) for workers=1..N."""
     corpus_dir = _REPO_ROOT / "corpus"
     source_mds = sorted(corpus_dir.rglob("*.md"))
+    if not source_mds:
+        raise SystemExit("Put Markdown files in corpus/ before running this benchmark.")
     repeats = 6  # 35 * 6 = 210 files
     results: list[dict[str, Any]] = []
 
@@ -253,6 +255,8 @@ def benchmark_search() -> dict[str, Any]:
     """Measure BM25F build/save/load/query latency vs legacy BoW+Cosine across corpus scales."""
     corpus_dir = _REPO_ROOT / "corpus"
     source_mds = sorted(corpus_dir.rglob("*.md"))
+    if not source_mds:
+        raise SystemExit("Put Markdown files in corpus/ before running this benchmark.")
     scales = (1, 5, 15)
     bm25_scale_results: list[dict[str, Any]] = []
     legacy_scale_results: list[dict[str, Any]] = []

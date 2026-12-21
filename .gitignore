@@ -23,3 +23,6 @@ out_md/*
 !out_md/.gitkeep
 index/*
 !index/.gitkeep
+
+# Local documents, not redistributed
+corpus/
